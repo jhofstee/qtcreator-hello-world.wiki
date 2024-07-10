@@ -52,3 +52,15 @@ Next add a new kit:
 ```-DCMAKE_TOOLCHAIN_FILE:UNINITIALIZED=/opt/venus/current/sysroots/x86_64-ve-linux/usr/share/cmake/Qt6Toolchain.cmake```
 
 ![image](https://github.com/jhofstee/qtcreator-hello-world/assets/1315205/222e41fe-1ba4-45a0-8648-e3f971c1fa47)
+
+## Run an example cmake project
+
+### If above is done correctly, the CMake Initial Configuration should look something like:
+
+![image](https://github.com/jhofstee/qtcreator-hello-world/assets/1315205/bfe0579b-4efa-4cea-86c0-068df60f0ecc)
+
+End the current configuration like:
+
+![image](https://github.com/jhofstee/qtcreator-hello-world/assets/1315205/20741737-b8ac-43c0-a36a-5a6b54d5c1e1)
+
+Note that the directory point to the Venus SDK. 
