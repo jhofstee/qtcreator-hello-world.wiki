@@ -71,7 +71,7 @@ Note that the directory point to the Venus SDK.
 
 Pressing run or debug from Qt Creator should now run on the target. Make sure no other application is using the screen!
 
-### 3.3 Something went wrond, now what?
+### 3.3 Something went wrong, now what?
 
 TODO...
 
