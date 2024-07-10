@@ -55,7 +55,9 @@ Next add a new kit:
 
 ## Run an example cmake project
 
-### If above is done correctly, the CMake Initial Configuration should look something like:
+### CMake config
+
+If above is done correctly, the CMake Initial Configuration should look something like:
 
 ![image](https://github.com/jhofstee/qtcreator-hello-world/assets/1315205/bfe0579b-4efa-4cea-86c0-068df60f0ecc)
 
