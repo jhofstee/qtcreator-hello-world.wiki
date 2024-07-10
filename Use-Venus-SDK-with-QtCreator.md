@@ -53,9 +53,9 @@ Next add a new kit:
 
 ![image](https://github.com/jhofstee/qtcreator-hello-world/assets/1315205/222e41fe-1ba4-45a0-8648-e3f971c1fa47)
 
-## Run an example cmake project
+## 3 Run an example cmake project
 
-### CMake config
+### 3.1 CMake config
 
 If above is done correctly, the CMake Initial Configuration should look something like:
 
@@ -65,4 +65,14 @@ End the current configuration like:
 
 ![image](https://github.com/jhofstee/qtcreator-hello-world/assets/1315205/20741737-b8ac-43c0-a36a-5a6b54d5c1e1)
 
-Note that the directory point to the Venus SDK. 
+Note that the directory point to the Venus SDK.
+
+### 3.2 Running on the target
+
+Pressing run or debug from Qt Creator should now run on the target. Make sure no other application is using the screen!
+
+### 3.3 Something went wrond, now what?
+
+TODO...
+
+
