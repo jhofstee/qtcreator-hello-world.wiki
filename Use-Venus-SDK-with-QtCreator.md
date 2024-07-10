@@ -2,7 +2,7 @@
 
 TODO
 
-## Setup the Qt Kit
+## Setup the Qt Kit for Cross Compiling
 
 ### 2.1. Add the debugger
 
