@@ -12,6 +12,8 @@ TODO
 /opt/venus/current/sysroots/x86_64-ve-linux/usr/bin/arm-ve-linux-gnueabi/arm-ve-linux-gnueabi-gdb
 ```
 
+![image](https://github.com/jhofstee/qtcreator-hello-world/assets/1315205/2ab7a801-5362-41b9-ba6f-d2e6ac06064a)
+
 ### 2.2. Add the cross-compiler
 
 * Same screen, but then one tab to the left: *Compilers*. 
@@ -24,6 +26,9 @@ Select *GCC->C++* as the type. And point it to `arm-ve-linux-gnueabi-g++`
 
 Result will look like this:
 
+![image](https://github.com/jhofstee/qtcreator-hello-world/assets/1315205/31488d4e-e959-47bf-a58c-4a30edad72c5)
+
+
 ### 2.3. Add the Qt 6 version
 
 Same screen, but then one tab to the left, *Qt Versions*.  
@@ -31,6 +36,8 @@ Point it to
 ```    
 /opt/venus/current/sysroots/x86_64-ve-linux/usr/bin/qt6/qmake
 ```
+
+![image](https://github.com/jhofstee/qtcreator-hello-world/assets/1315205/9ac6fe55-096b-4cc1-9eb2-163c394d9304)
 
 ### 2.4 Press Apply
 The previous settings won't be available in the next step otherwise.
