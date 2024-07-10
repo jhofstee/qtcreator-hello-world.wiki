@@ -53,6 +53,8 @@ Next add a new kit:
 
 ![image](https://github.com/jhofstee/qtcreator-hello-world/assets/1315205/222e41fe-1ba4-45a0-8648-e3f971c1fa47)
 
+![image](https://github.com/jhofstee/qtcreator-hello-world/assets/1315205/c2171f0c-dc25-48be-a156-afc73a9a6d6e)
+
 ## 3 Run an example cmake project
 
 ### 3.1 CMake config
