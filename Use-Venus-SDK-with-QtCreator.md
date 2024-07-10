@@ -36,3 +36,4 @@ Point it to
 
 ### 2.5
 
+![image](https://github.com/jhofstee/qtcreator-hello-world/assets/1315205/222e41fe-1ba4-45a0-8648-e3f971c1fa47)
