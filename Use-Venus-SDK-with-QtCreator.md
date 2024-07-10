@@ -1,0 +1,23 @@
+### 4.1. Add the debugger
+
+* Goto *Tools->Options->Kits->Debuggers*
+  * Click add and point it to:
+```
+/opt/venus/current/sysroots/x86_64-ve-linux/usr/bin/arm-ve-linux-gnueabi/arm-ve-linux-gnueabi-gdb
+```
+
+### 4.2. Add the cross-compiler
+
+* Same screen, but then one tab to the left: *Compilers*. 
+  * press *Add* Select *GCC->C* as the type
+  * point it to:  
+    `/opt/venus/current/sysroots/x86_64-ve-linux/usr/bin/arm-ve-linux-gnueabi/arm-ve-linux-gnueabi-gcc`
+
+Then do the same for the C++ compiler:  
+Select *GCC->C++* as the type. And point it to `arm-ve-linux-gnueabi-g++`
+
+Result will look like this:
+
+
+
+
