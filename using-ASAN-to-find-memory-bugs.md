@@ -7,7 +7,7 @@ There after install the compiler and asan.
 ```opkg install packagegroup-core-buildessential libasan-dev libubsan-dev```
 
 ## create a test program
-Create a problematic program, e.g. as test.c
+Create a problematic program, e.g. as bug.c
 ```c
 int main() {
 	char a[10];
@@ -15,12 +15,12 @@ int main() {
 	return 0;
 }
 ```
-and compile it with ```gcc -fsanitize=address test.c -o test```.
+and compile it with ```gcc -fsanitize=address bug.c -o bug```.
 
 ## run it
 When executed it will produce:
 ```console
-root@ekrano:~# ./test
+root@ekrano:~# ./bug
 =================================================================
 ==6563==ERROR: AddressSanitizer: stack-buffer-overflow on address 0xb4f00034 at pc 0x000106f4 bp 0xbea7aae4 sp 0xbea7aadc
 WRITE of size 1 at 0xb4f00034 thread T0
