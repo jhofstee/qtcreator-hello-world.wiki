@@ -1,6 +1,6 @@
 # On a target
 
-## install with opkg
+## install packages
 First make sure [opkg](https://github.com/victronenergy/venus/wiki/commandline---development#opkg) is setup correctly.
 There after install the compiler and asan.
 
