@@ -1,6 +1,7 @@
 **Note:** available since Venus OS v3.70
 
-# On a target
+# Compiling with asan / ubsan on a target
+These are just small example how to enable ASAN / UBSAN. Search the internet for more details about these sanitizers. 
 
 ## install packages
 First make sure [opkg](https://github.com/victronenergy/venus/wiki/commandline---development#opkg) is setup correctly.
