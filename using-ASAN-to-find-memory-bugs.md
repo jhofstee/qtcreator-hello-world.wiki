@@ -72,6 +72,7 @@ Shadow byte legend (one shadow byte represents 8 application bytes):
 ```
 
 ## ubsan test
+Besides asan also ubsan is available, checking for undefined behavior. asan and ubsan can also be combined.
 
 overflow.c
 ```
