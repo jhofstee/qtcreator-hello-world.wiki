@@ -1,4 +1,4 @@
-**Note:** Available since Venus OS v3.70
+**Note:** available since Venus OS v3.70
 
 # On a target
 
