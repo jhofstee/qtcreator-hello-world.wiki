@@ -6,8 +6,9 @@ There after install the compiler and asan.
 
 ```opkg install packagegroup-core-buildessential libasan-dev libubsan-dev```
 
-## create a test program
-Create a problematic program, e.g. as bug.c
+## simple test
+### create a test program
+Create a problematic program, e.g. bug.c
 ```c
 int main() {
 	char a[10];
@@ -17,7 +18,7 @@ int main() {
 ```
 and compile it with ```gcc -fsanitize=address bug.c -o bug```.
 
-## run it
+### run it
 When executed it will produce:
 ```console
 root@ekrano:~# ./bug
@@ -70,4 +71,41 @@ Shadow byte legend (one shadow byte represents 8 application bytes):
 ==6563==ABORTING
 ```
 
+## shared test
+Just for testing, nobody in his right mind does this normally like this.
 
+### create files
+
+test.c
+```c
+int test() {
+	char a[10];
+	a[20] = 'a';
+	return 0;
+}
+```
+
+main.c
+```
+extern void test(void);
+
+int main()
+{
+	test();
+	return 0;
+}
+```
+
+Mind the **-fsanitize=address** in the link step.
+```
+gcc -fPIC -fsanitize=address -c test.c -o test.o
+gcc --shared test.o -o libtest.so
+gcc -fsanitize=address main.c -L. -ltest
+export LD_LIBRARY_PATH=.
+```
+
+## cmake
+```
+add_compile_options(-fsanitize=address)
+add_link_options(-fsanitize=address)
+```
