@@ -89,8 +89,7 @@ main.c
 ```
 extern void test(void);
 
-int main()
-{
+int main() {
 	test();
 	return 0;
 }
