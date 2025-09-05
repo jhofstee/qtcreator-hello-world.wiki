@@ -71,6 +71,23 @@ Shadow byte legend (one shadow byte represents 8 application bytes):
 ==6563==ABORTING
 ```
 
+## ubsan test
+
+overflow.c
+```
+int main(int argc, char **argv) {
+  int k = 0x7fffffff;
+  k += argc;
+  return 0;
+}
+```
+
+```
+root@ekrano:~# gcc -fsanitize=undefined overflow.c -o overflow
+.root@ekrano:~# ./overflow 
+overflow.c:3:5: runtime error: signed integer overflow: 2147483647 + 1 cannot be represented in type 'int'
+```
+
 ## shared test
 Just for testing, nobody in his right mind does this normally like this.
 
