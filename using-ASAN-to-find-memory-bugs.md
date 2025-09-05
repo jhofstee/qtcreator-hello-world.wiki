@@ -110,3 +110,6 @@ When running ```export LD_LIBRARY_PATH=. && ./test``` the output should be like 
 add_compile_options(-fsanitize=address)
 add_link_options(-fsanitize=address)
 ```
+
+# Running remote;y / with the SDK
+The SDK contains support for libasan by default. Compilation is like above, the only thing which needs to be installed done on the target is ``` opkg install libasan```.
