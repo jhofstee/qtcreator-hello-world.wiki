@@ -100,9 +100,10 @@ Mind the **-fsanitize=address** in the link step.
 ```
 gcc -fPIC -fsanitize=address -c test.c -o test.o
 gcc --shared test.o -o libtest.so
-gcc -fsanitize=address main.c -L. -ltest
-export LD_LIBRARY_PATH=.
+gcc -fsanitize=address main.c -L. -ltest -o test
 ```
+
+When running ```export LD_LIBRARY_PATH=. && ./test``` the output should be like above.
 
 ## cmake
 ```
